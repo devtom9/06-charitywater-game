@@ -22,3 +22,11 @@ The development process focused on implementing game mechanics, handling player 
 
 The project resulted in an interactive game that combines web development with awareness of a global humanitarian issue.
 Through this project, I strengthened my understanding of JavaScript, DOM manipulation, event handling, and interactive web development. I also gained experience working with an existing codebase and extending its functionality rather than building an application entirely from scratch.
+
+USER INTERFACE
+
+<img width="626" height="434" alt="image" src="https://github.com/user-attachments/assets/c83e9302-2aec-4b6b-9cd0-0933494f8571" />
+
+CODE SNIPPET
+
+
