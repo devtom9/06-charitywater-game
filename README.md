@@ -29,4 +29,6 @@ USER INTERFACE
 
 CODE SNIPPET
 
+<img width="481" height="298" alt="image" src="https://github.com/user-attachments/assets/de95f806-f6a5-4556-b95c-528623d9e93c" />
+
 
