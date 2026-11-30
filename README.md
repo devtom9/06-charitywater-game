@@ -10,8 +10,11 @@ Key Features
 -charity: water-inspired visual design
 
 Technologies Used
+
 HTML – Game structure and layout
+
 CSS – Visual styling and animations
+
 JavaScript – Game logic, event handling, and user interactions
 
 Development Process
